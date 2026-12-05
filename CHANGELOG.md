@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## 1.2.1
 
 * Support multi window with package `desktop_multi_window`
