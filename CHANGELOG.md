@@ -1,4 +1,4 @@
-## Unreleased
+## 1.2.2
 
 - Require Dart 3.0 or later.
 
